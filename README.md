@@ -19,7 +19,7 @@
 
 Website for Kazachiy Khleb ("Cossack Bread"), a bakery chain that has been baking since 2010: product catalog with categories, product pages and contacts.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 
