@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&family=Fondamento&display=swap');
 * {
     box-sizing: border-box;
     scroll-behavior: smooth;
@@ -22,6 +22,7 @@ body {
 }
 
 .hero_container {
+    width: 100%;
     max-width: 1920px;
     margin: auto;
     padding: 0 258px;
@@ -37,12 +38,14 @@ body {
     font-weight: 400;
     font-size: 100px;
     color: #FFFFFF;
-    line-height: 0px;
+    line-height: 130px;
 }
 
 .hero_title span {
-    font-size: 165px;
-    font-family: izvod;
+    display: block;
+    font-size: 140px;
+    /* Izvod has no Latin glyphs, so the English title uses a calligraphic Latin face */
+    font-family: Fondamento, izvod, serif;
 }
 
 .hero_paragraph {
